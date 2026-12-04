@@ -42,4 +42,4 @@ A lightweight, offline Android command-line password manager powered by AES-256-
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/PassVaultCLI.git
+   git clone [https://github.com/](https://github.com/)<avromostaficse-commits>
